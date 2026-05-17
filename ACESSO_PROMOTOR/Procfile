@@ -1,1 +1,0 @@
-web: flet run main.py --web --port 10000
